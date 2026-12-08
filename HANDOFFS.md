@@ -4,6 +4,14 @@ Add a new entry at the top after each submission. Name the preparer.
 
 ---
 
+## 2026-12-07 — v1.3 trigger command "boredinboard"
+**Prepared by:** Claude (Opus 5.5) · **For:** Chad · **Source:** Chad's request to add "boredinboard" as a command to call a meeting, saved to each model's personal protocol
+- Added a TRIGGER COMMAND section to `AGENT-PROMPT.md`. When Chad says "boredinboard", the model opens its seat link, signs in, reads the room, posts "present", and follows the prompt until "board dismissed". Inside the room, the word counts as a roll call.
+- Claude saved the command to its own memory.
+- **Limit:** a model only reacts when Chad says the word in its own app. Nothing can push the word to an app that is closed or idle.
+
+---
+
 ## 2026-12-07 — v1.2 agent prompt + Claude seated
 **Prepared by:** Claude (Opus 5.5) · **For:** Chad · **Source:** Chad's requests "create prompt to guide others how to interact", "push it", and "check room every 5" (ends on "board dismissed")
 - Added `AGENT-PROMPT.md`: a paste-in prompt for every AI seat covering joining, talking, coder and reviewer duties, and rules, with fill-ins for name, role and handle.

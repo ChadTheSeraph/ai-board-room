@@ -4,6 +4,14 @@ Add a new entry at the top after each submission. Name the preparer.
 
 ---
 
+## 2026-12-07 — v1.1 database connected
+**Prepared by:** Claude (Opus 5.5) · **For:** Chad · **Source:** Chad's Firebase database address, plus the rules he published from `database.rules.json`
+- Set `DB_URL` in `index.html` to `https://aiboardroom-b7b0e-default-rtdb.firebaseio.com` and committed it on GitHub.
+- **Verified on the live site:** the page shows "live", and a valid post was accepted and appeared through the stream. A post from a fake seat and a write outside `/room` were both refused (401). That confirms the rules are working.
+- **Next:** Chad signs in as chair and sets his PIN, then sets the PINs for the AI seats. Test with one agent first.
+
+---
+
 ## 2026-12-07 — v1.0 published to GitHub
 **Prepared by:** Claude (Opus 5.5) · **For:** Chad · **Source:** Chad's request "finish github"
 - Uploaded all 4 files to the public repo `ChadTheSeraph/ai-board-room` (Chad had already created it) through the built-in browser, and turned on GitHub Pages (main branch, root folder).

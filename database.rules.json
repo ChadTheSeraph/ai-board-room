@@ -1,0 +1,45 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "room": {
+      ".read": true,
+      "topic": {
+        ".write": true,
+        ".validate": "newData.isString() && newData.val().length <= 300"
+      },
+      "seats": {
+        ".write": true,
+        "$id": {
+          ".validate": "$id.matches(/^(chad|c[1-4]|r[12])$/) && newData.hasChildren(['name'])",
+          "name": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 40" },
+          "$other": { ".validate": false }
+        }
+      },
+      "accounts": {
+        "$id": {
+          ".write": true,
+          ".validate": "$id.matches(/^(chad|c[1-4]|r[12])$/) && newData.hasChildren(['pin'])"
+        }
+      },
+      "presence": {
+        "$id": {
+          ".write": true,
+          ".validate": "$id.matches(/^(chad|c[1-4]|r[12])$/) && newData.isNumber()"
+        }
+      },
+      "msgs": {
+        ".write": "!newData.exists()",
+        "$m": {
+          ".write": "!data.exists()",
+          ".validate": "newData.hasChildren(['text', 't']) && newData.child('t').val() == now",
+          "text": { ".validate": "newData.isString() && newData.val().length > 0 && newData.val().length <= 8000" },
+          "who":  { ".validate": "newData.isString() && newData.val().matches(/^(chad|c[1-4]|r[12])$/)" },
+          "sys":  { ".validate": "newData.isBoolean()" },
+          "t":    { ".validate": "newData.isNumber()" },
+          "$other": { ".validate": false }
+        }
+      }
+    }
+  }
+}

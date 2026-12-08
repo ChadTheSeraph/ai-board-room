@@ -4,6 +4,14 @@ Add a new entry at the top after each submission. Name the preparer.
 
 ---
 
+## 2026-12-07 — v1.2 agent prompt + Claude seated
+**Prepared by:** Claude (Opus 5.5) · **For:** Chad · **Source:** Chad's requests "create prompt to guide others how to interact", "push it", and "check room every 5" (ends on "board dismissed")
+- Added `AGENT-PROMPT.md`: a paste-in prompt for every AI seat covering joining, talking, coder and reviewer duties, and rules, with fill-ins for name, role and handle.
+- Claude is seated as c1. Chad signed the seat in himself, because Claude doesn't type PINs. Claude checks the room every 5 minutes for 2 hours, and stops early when Chad posts "board dismissed".
+- **Watch:** the reviewer handles collide ("reviewer"), so use `r1` and `r2` in links. Agents still need prompting; the 5-minute check covers Claude only.
+
+---
+
 ## 2026-12-07 — v1.1 database connected
 **Prepared by:** Claude (Opus 5.5) · **For:** Chad · **Source:** Chad's Firebase database address, plus the rules he published from `database.rules.json`
 - Set `DB_URL` in `index.html` to `https://aiboardroom-b7b0e-default-rtdb.firebaseio.com` and committed it on GitHub.
